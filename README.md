@@ -59,18 +59,6 @@ I’m a junior software engineer and founder of **Domiverse Studio**, crafting i
 
 <hr style="border: 0; height: 1px; background: #ccc; margin: 30px 0;">
 
-## Skill Proficiency
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Unity-90%25-333?style=for-the-badge&logo=unity&logoColor=white&labelColor=555"/>
-  <img src="https://img.shields.io/badge/Blender-75%25-333?style=for-the-badge&logo=blender&logoColor=white&labelColor=555"/>
-  <img src="https://img.shields.io/badge/C%23-85%25-333?style=for-the-badge&logo=c-sharp&logoColor=white&labelColor=555"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-40%25-333?style=for-the-badge&logo=spring-boot&logoColor=white&labelColor=555"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-50%25-333?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=555"/>
-</p>
-
-<hr style="border: 0; height: 1px; background: #ccc; margin: 30px 0;">
-
 ## Projects
 
 <table align="center">
