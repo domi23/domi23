@@ -112,23 +112,24 @@ I’m a middle software engineer and founder of **Domiverse Studio**, crafting i
   <img src="https://komarev.com/ghpvc/?username=domi23&label=Profile%20views&color=777777&style=flat" alt="Profile views" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d0d0d0,100:e8e8e8&height=100&section=footer&animation=fadeIn" width="100%"/>
-</p>
 
 ## GitHub Statistics
  
 <div align="center">
 
-![Profile Detail](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FOCKUSTY&theme=github_dark)
+![Profile Detail](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=domi236&theme=github_dark)
 
-![Languages by repository](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FOCKUSTY&theme=github_dark)
-![The most commonly used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FOCKUSTY&layout=compact&theme=github_dark)
+![Languages by repository](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=domi236&theme=github_dark)
+![The most commonly used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=domi236&layout=compact&theme=github_dark)
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=fockusty&show_icons=true&theme=github_dark)
-![Commit streak](https://github-readme-streak-stats.herokuapp.com?user=FOCKUSTY&theme=github-dark&hide_border=true&border_radius=20&date_format=M%20j%5B%2C%20Y%5D)
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=domi236&show_icons=true&theme=github_dark)
+![Commit streak](https://github-readme-streak-stats.herokuapp.com?user=domi236&theme=github-dark&hide_border=true&border_radius=20&date_format=M%20j%5B%2C%20Y%5D)
 
 </div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d0d0d0,100:e8e8e8&height=100&section=footer&animation=fadeIn" width="100%"/>
+</p>
 
 <p align="center">
   <i>“Live as if you were to die tomorrow. Learn as if you were to live forever.” — Mahatma Gandhi</i>
