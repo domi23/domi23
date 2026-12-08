@@ -117,13 +117,13 @@ I’m a middle software engineer and founder of **Domiverse Studio**, crafting i
  
 <div align="center">
 
-![Profile Detail](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=domi236&theme=github_dark)
+![Profile Detail](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=domi23&theme=github_dark)
 
-![Languages by repository](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=domi236&theme=github_dark)
+![Languages by repository](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=domi23&theme=github_dark)
 ![The most commonly used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=domi236&layout=compact&theme=github_dark)
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=domi236&show_icons=true&theme=github_dark)
-![Commit streak](https://github-readme-streak-stats.herokuapp.com?user=domi236&theme=github-dark&hide_border=true&border_radius=20&date_format=M%20j%5B%2C%20Y%5D)
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=domi23&show_icons=true&theme=github_dark)
+![Commit streak](https://github-readme-streak-stats.herokuapp.com?user=domi23&theme=github-dark&hide_border=true&border_radius=20&date_format=M%20j%5B%2C%20Y%5D)
 
 </div>
 
